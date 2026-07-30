@@ -25,5 +25,5 @@ jobs:
       - name: Install Dependencies
         run: npm install
 
-      - name: Verify Application Starts
+      - name: Verify JavaScript Syntax
         run: node --check index.js
